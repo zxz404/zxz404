@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👋 Hi, I'm Fatkhan!<br><br> 🌐 About Me<br>- 💻 I'm a Web Developer  <br>- 🚀 Skilled in **PHP**, **JavaScript**, and **Flutter**  <br>- 🌱 Currently learning more about modern web technologies  <br>- 🎯 Interested in creating efficient and user-friendly web applications  <br><br> 🛠️ Tech Stack<br>- **Frontend:** HTML, CSS, JavaScript, Flutter  <br>- **Backend:** PHP  <br>- **Database:** MySQL, PostgreSQL  <br>- **Tools:** Git, VSCode, XAMPP  
+# 👋 Hi, I'm Fatkhan!<br><br> 🌐 About Me<br>-  I'm a Web Developer  <br>-  Skilled in **PHP**, **JavaScript**, and **Flutter**  <br>-  Currently learning more about modern web technologies  <br>-  Interested in creating efficient and user-friendly web applications  <br><br> 🛠️ Tech Stack<br>- **Frontend:** HTML, CSS, JavaScript, Flutter  <br>- **Backend:** PHP  <br>- **Database:** MySQL, PostgreSQL  <br>- **Tools:** Git, VSCode, XAMPP  
 
 
 ## 🌐 Socials:
